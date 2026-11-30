@@ -1,0 +1,26 @@
+#printing the first step after I wake up
+print("The first step after I wake up is to brush my teeth")
+# printing the second step after I wake up
+print("The second step after I wake up is to take a bath")
+# printing the third step after I wake up
+print("The third step after I wake up is to wear school uniform")
+#printing the fourth step after I wake up
+print("The fourth step after I wake up is to have breakfast with milk")
+#printing the fifth step after I wake up
+print("The fifth step after I wake up is to go to school")
+#printing the sixth step after I wake up
+print("The sixth step after I wake up is to study in school")
+#printing the seventh step after I wake up
+print("The seventh step after I wake up is to come back home")
+#printing the eighth step after I wake up
+print("The eighth step after I wake up is to have lunch ")
+#printing the ninth step after I wake up
+print("The ninth step after I wake up is to watch some television")
+#printing the tenth step after I wake up
+print("The tenth step after I wake up is to do my homework")
+#printing the eleventh step after I wake up
+print("The eleventh step after I wake up is to play football with my friends")
+#printing the twelfth step after I wake up
+print("The twelfth step after I wake up is to have dinner with my family")
+#printing the thirteenth step after I wake up
+print("The thirteenth step after I wake up is to go to bed and sleep")
