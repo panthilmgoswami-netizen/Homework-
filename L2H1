@@ -1,0 +1,13 @@
+#printing the values of variables
+dhyan=21  
+mohit=5 
+panthil=29 
+raj=1 
+mahesh=5 
+print (dhyan)
+print (mohit)
+print (panthil)
+print (raj)
+print(mahesh)
+y=input("Enter your name:")
+print("\nhello",y, "\nhappy birthday")
