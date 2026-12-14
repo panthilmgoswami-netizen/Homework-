@@ -1,0 +1,4 @@
+#printing any word in lower case
+name= "panthil goswami"
+#using .upper() function to make the given word transform into upper case
+print("My name is:", name. upper() , "\nI love football")
