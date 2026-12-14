@@ -1,0 +1,13 @@
+#PRINTING THE BIRTHDAY DATES IN DIFFERENT VAARIABLES
+Dhruv="12 may"
+Darsh="31 december"
+Raj="5 may"
+Het="18 october"
+#printing everyone's birthday dates 
+print("Dhruv's birthday:", Dhruv)
+print("Raj's birthday:", Raj)
+print("Het's birthday:", Het)
+#printing the birthday date of an new friend by first entering there name
+Naman= "29 Jan"
+print("\nThe name of my new friend is Naman")
+print("Naman's birthday is:", Naman)
